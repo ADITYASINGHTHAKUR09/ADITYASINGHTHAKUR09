@@ -1,13 +1,23 @@
-# Aditya Thakur
+### Hi, I'm Aditya Pravinsingh Thakur
 
-MSc Artificial Intelligence student at the University of East London, building practical AI agents, ML/NLP pipelines, and data-backed applications.
+**MSc Artificial Intelligence @ University of East London** · Building practical AI agents, ML/NLP systems, and data-driven applications.
 
-[LinkedIn](https://www.linkedin.com/in/aditya-thakur-ai) · [Portfolio](https://github.com/ADITYASINGHTHAKUR09/My-Porfilio-website)
+- 🔗 **LinkedIn:** [linkedin.com/in/aditya-thakur-ai](https://www.linkedin.com/in/aditya-thakur-ai)
+- 📍 **Location:** London, United Kingdom
+- 💻 **Portfolio:** [Personal portfolio](https://github.com/ADITYASINGHTHAKUR09/My-Porfilio-website)
 
-## Selected work
+---
 
-- **[Personal portfolio](https://github.com/ADITYASINGHTHAKUR09/My-Porfilio-website)** — A responsive personal site built with HTML, CSS, and JavaScript. It brings together projects, experience, and education; preview it locally with `python3 -m http.server 8080`.
+#### What I'm Building & Exploring
 
-## Current focus
+- **Agentic AI & LLM workflows:** Multi-agent orchestration, tool calling, retrieval-augmented generation (RAG), and workflow automation with Python, FastAPI, LangChain/LangGraph, and n8n.
+- **Applied ML, NLP & optimization:** Predictive modeling, text classification, constraint and scheduling optimization, plus data processing and analytics.
+- **Full-stack & containerized systems:** APIs, database-backed services, and reproducible local environments with Docker and PostgreSQL.
 
-Building and documenting practical AI and machine-learning projects, with an emphasis on useful systems, clear setup instructions, and measurable results. This showcase will grow as those projects are ready to share.
+#### Core Stack
+
+`Python` · `FastAPI` · `LangChain` · `LangGraph` · `PyTorch / ML & NLP` · `PostgreSQL` · `Docker` · `n8n` · `SQL & Data Analytics`
+
+#### Starting a new project?
+
+Use the [AI/ML project README template](PROJECT_README_TEMPLATE.md) to document the problem, architecture, setup, and evaluation.
